@@ -1,0 +1,7 @@
+OPENAI_API_KEY = ""
+GEMINI_API_KEY = ""
+TAVILY_API_KEY = ""
+
+ContextSummary_Model = 'gemini/gemini-2.5-flash'
+Judgment_Model = 'gemini/gemini-2.5-flash'
+Thinking_Model = 'gemini/gemini-2.5-pro'
